@@ -1,0 +1,46 @@
+SYED RAYYAN
+B.Tech CSE (AI & ML) Student | Aspiring AI Engineer | Software Development
+9259620874 | kingkabir327@gmail.com
+GitHub: github.com/knkabir327-sketch | LinkedIn: linkedin.com/in/abdul-kabir-khan-955761380
+SUMMARY
+B.Tech Computer Science (AI & ML) student with a foundation in C++, JavaScript, data structures and web
+development. Builds AI-powered applications and multiple business websites using LLM APIs, AI-assisted
+development tools and structured prompting. Actively learning Python and core machine learning, and keen to
+contribute to practical Generative AI projects as an intern.
+EDUCATION
+B.Tech, Computer Science & Engineering (AI & ML) | Hi-Tech Institute of Engineering and Technology (HIET),
+Ghaziabad | 2nd Year (Currently pursuing)
+SKILLS
+• Programming: C++ (DSA, problem solving), JavaScript, HTML, CSS
+• Web: React, component-based UI, routing, basic CRUD
+• AI & Prompting: Prompt engineering (task decomposition, structured prompts, iterative refinement), Gemini API
+integration, AI-assisted website and app development, debugging and documentation
+• Tools: Google Antigravity, Git, GitHub, VS Code
+• Currently learning: Python, NumPy/Pandas/Scikit-learn, ML fundamentals, RAG and embeddings
+PROJECTS
+Designs Law Assistant | AI document Q&A prototype (built with Google Antigravity)
+• Built a document question-answering tool that answers queries from an official design-regulations manual using
+an LLM and a retrieval pipeline.
+• Wrote and refined prompts so answers stay grounded in the source document and say so when the answer isn't
+found.
+• Tested the tool against sample questions and iterated on response quality.
+VEYRA | AI voice-based viva practice prototype (built with Google Antigravity)
+• Prototyped an app that asks viva-style questions and responds using an LLM, with speech recognition and
+text-to-speech.
+• Iterated on prompts to improve question relevance and topic-specific responses.
+Business Website Concepts | Self-initiated, for real local businesses (AI-assisted)
+• Designed and deployed 4 live websites on Vercel by writing structured prompts and iterating on the output with AI
+development tools. These are concept builds, not commissioned by the businesses.
+• Café De Flora (cafe): cafe-de-flora-gilt.vercel.app | Aarambh Studio: aarambh-studio.vercel.app
+• Shilpi Gill Makeup Studio: shilpi-gill-makeup-studio.vercel.app | Bindu by Nidhi Sharma:
+bindu-by-nidhi-sharma.vercel.app
+• Used prompting to define layout, content, branding and features per business (menus, bookings, galleries), then
+reviewed, debugged and refined the results.
+Student Directory | React web application
+• Built a React interface with reusable components, routing and basic CRUD operations in JavaScript.
+Smart India Hackathon | Participant
+• Participated in Smart India Hackathon, working in a team to build a prototype for a given problem statement.
+WHY I'M A FIT
+• Relevant AI & ML degree, DSA practice in C++, and hands-on experience building with LLM APIs.
+• Fast learner: shipped working AI prototypes using modern tools while still learning the fundamentals, and I am
+now building Python and ML skills.
